@@ -84,3 +84,18 @@ export function getSubjectTasks(store, weekKey, subject) {
 export function newTaskId() {
   return `t_${Date.now()}_${Math.random().toString(36).slice(2, 9)}`;
 }
+
+/**
+ * @param {PlannerStore} store
+ * @param {string} weekKey
+ * @param {string} subject
+ * @param {string[]} texts
+ */
+export function appendTaskTexts(store, weekKey, subject, texts) {
+  const tasks = getSubjectTasks(store, weekKey, subject);
+  for (const text of texts) {
+    const t = text.trim();
+    if (!t) continue;
+    tasks.push({ id: newTaskId(), text: t, done: false });
+  }
+}
