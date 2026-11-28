@@ -72,6 +72,14 @@ export const GAMES = [
     description:
       '挑一种苔藓，浇水、晒太阳、施肥，看着它在花盆里慢慢长大——还能收进图鉴！',
   },
+  {
+    id: 'planner',
+    title: '每周学习安排',
+    emoji: '📚',
+    href: '/planner/',
+    description:
+      '按周记下语文、数学、英语的功课，做完就打勾，下周再记新的一周！',
+  },
 ];
 
 /** 从 localStorage 读取某游戏的本地最高分与最高关卡（导航页展示用） */

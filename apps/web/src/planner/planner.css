@@ -1,0 +1,364 @@
+/* 每周学习安排 — 表格 + 平板触控 */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.planner-page {
+  --text: #1a2b3c;
+  --muted: #5a6b7c;
+  --card: rgba(255, 255, 255, 0.96);
+  --accent: #5c6bc0;
+  --accent-soft: #9fa8da;
+  --done: #43a047;
+  --touch: 48px;
+  --grid-border: rgba(92, 107, 192, 0.22);
+  margin: 0;
+  min-height: 100dvh;
+  font-family: system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 16px;
+  color: var(--text);
+  background: linear-gradient(165deg, #e3f2fd 0%, #f3e5f5 50%, #fff8e1 100%);
+  padding: 10px 10px 32px;
+}
+
+.planner-header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.back-link {
+  display: inline-block;
+  font-size: 15px;
+  color: var(--muted);
+  text-decoration: none;
+  margin-bottom: 4px;
+}
+
+.planner-header h1 {
+  font-size: clamp(24px, 5vw, 32px);
+  font-weight: 800;
+  margin: 0;
+}
+
+.tagline {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.planner-root {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.voice-panel {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 14px 14px 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+  margin-bottom: 12px;
+}
+
+.voice-title {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.voice-hint {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.voice-week-range {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.voice-textarea,
+.cell-textarea {
+  width: 100%;
+  min-height: 72px;
+  padding: 10px 12px;
+  border: 2px solid var(--accent-soft);
+  border-radius: 14px;
+  font-size: 16px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.voice-textarea:focus,
+.cell-textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.voice-actions,
+.cell-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.view-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.week-btn {
+  min-height: var(--touch);
+  padding: 10px 16px;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.week-btn-today {
+  background: var(--accent);
+  color: #fff;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+  background: var(--card);
+}
+
+.planner-grid {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.planner-grid th,
+.planner-grid td {
+  border: 1px solid var(--grid-border);
+  vertical-align: top;
+  padding: 10px 8px;
+}
+
+.grid-corner {
+  width: 118px;
+  font-size: 15px;
+  font-weight: 800;
+  background: rgba(92, 107, 192, 0.1);
+}
+
+.grid-subject-head {
+  font-size: 17px;
+  font-weight: 800;
+  text-align: center;
+  background: rgba(92, 107, 192, 0.08);
+}
+
+.grid-week-label {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.35;
+  background: rgba(255, 248, 225, 0.65);
+}
+
+.grid-week-row.is-this-week .grid-week-label {
+  background: rgba(92, 107, 192, 0.15);
+}
+
+.week-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  color: #fff;
+  background: var(--accent);
+  border-radius: 999px;
+  padding: 2px 8px;
+  margin-bottom: 4px;
+}
+
+.week-range-text {
+  display: block;
+}
+
+.grid-cell {
+  width: 28%;
+}
+
+.cell-empty {
+  margin: 0 0 8px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.grid-task-list {
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.grid-task {
+  display: grid;
+  grid-template-columns: auto auto 1fr auto auto;
+  gap: 4px 6px;
+  align-items: start;
+  padding: 6px 4px;
+  border-radius: 10px;
+  background: rgba(92, 107, 192, 0.06);
+  margin-bottom: 6px;
+}
+
+.grid-task.is-done {
+  opacity: 0.88;
+}
+
+.grid-task-num {
+  font-weight: 800;
+  color: var(--accent);
+  font-size: 14px;
+  padding-top: 12px;
+}
+
+.grid-task-check-wrap {
+  display: flex;
+  align-items: center;
+  min-height: var(--touch);
+}
+
+.task-check {
+  width: 26px;
+  height: 26px;
+  margin: 0;
+  accent-color: var(--done);
+  cursor: pointer;
+}
+
+.grid-task-text {
+  font-size: 15px;
+  line-height: 1.4;
+  word-break: break-word;
+  padding: 10px 0;
+}
+
+.grid-task.is-done .grid-task-text {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.task-done-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--done);
+  align-self: center;
+}
+
+.task-delete {
+  min-width: 40px;
+  min-height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(229, 115, 115, 0.18);
+  color: #c62828;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  align-self: center;
+}
+
+.cell-add {
+  margin-top: 4px;
+}
+
+.cell-textarea {
+  min-height: 56px;
+  font-size: 14px;
+}
+
+.add-btn,
+.mic-btn {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.add-btn {
+  background: var(--accent);
+  color: #fff;
+}
+
+.mic-btn {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid var(--accent-soft);
+}
+
+.mic-btn.is-listening {
+  border-color: #e53935;
+  background: rgba(229, 57, 53, 0.12);
+}
+
+.mic-btn[hidden] {
+  display: none;
+}
+
+.voice-add-btn {
+  flex: 1 1 140px;
+}
+
+.planner-toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: min(92vw, 420px);
+  background: rgba(26, 43, 60, 0.92);
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-size: 15px;
+  z-index: 10;
+  text-align: center;
+}
+
+.planner-toast[hidden] {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .planner-page {
+    padding: 14px 18px 36px;
+  }
+
+  .grid-task-text {
+    font-size: 16px;
+  }
+}
