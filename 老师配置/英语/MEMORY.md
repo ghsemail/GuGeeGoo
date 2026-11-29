@@ -8,11 +8,12 @@
 
 ## 当前课程进度
 
-**新概念英语第一册 · Lesson 1—3**
+**新概念英语第一册 · Lesson 1—6（听写进行中）**
 
 | 批改 | 成绩 | 备注 |
 |------|------|------|
-| 第1—3课合听（31 词，不含 L3 方位词补充） | **27/31** | 11-28；错 ticket/cloakroom/pardon/very much；L1 9/11、L2 10/10、L3 8/10；错≤4不重听；意思未写；ticket 红勾仍计错；待巩固 4 词不熟悉 0/2 |
+| 第4—6课多单元听写（20 词，含 L1/L3 待巩固词） | **17/20** | 11-29；错 Swedish/ticket/American；L4 5/5、L5 本次 7/7、L6 本次 2/4；pardon/very much/cloakroom 升巩固中 1/2；错≤4不重听；意思未写；ticket 红勾仍计错 |
+| 第1—3课合听（31 词，不含 L3 方位词补充） | **27/31** | 11-28；错 ticket/cloakroom/pardon/very much；L1 9/11、L2 10/10、L3 8/10；错≤4不重听；意思未写；ticket 红勾仍计错 |
 
 **外研版五年级上册 · Unit 2 A green life**
 
@@ -50,7 +51,7 @@
 | 项目 | 内容 |
 |------|------|
 | 待巩固（五年级） | letter、biscuit、similar 巩固中 1/2；musical、difference、openly、exercise、complete、record 不熟悉 0/2（共 9 词） |
-| 待巩固（新概念 L1—3） | ticket、cloakroom、pardon、very much 不熟悉 0/2（共 4 词）；ticket 红笔订正待练 |
+| 待巩固（新概念） | ticket、Swedish、American 不熟悉 0/2；cloakroom、pardon、very much 巩固中 1/2（共 6 词）；ticket 红笔订正待练；Swedish/American 红笔三遍已练 |
 | 固定表 | **2026-11-23** Unit 3+4 多单元表已听写 **14/20**；错 ≥6 宜整组重听（打乱、不换表）；10-13 一二单元复习表保留存档；10-02 中文提示 2 次待家长确认 |
 | 详情（五年级） | `学科学习/英语/五年级/词汇/听写单词本.md` |
 | 详情（新概念） | `学科学习/英语/新概念/词汇/听写单词本.md` |
@@ -164,6 +165,7 @@
 
 | 日期 | 内容 |
 |------|------|
+| 2026-11-29 | 新概念第一册第4—6课多单元听写 **17/20**；错 Swedish/ticket/American；新建 L4—L6 听写明细；L1/L3 待巩固词 pardon/very much/cloakroom 升巩固中 1/2；Swedish/American 记忆卡片；待巩固 6 词 |
 | 2026-11-28 | 新概念第一册第1—3课合听 **27/31**；错 ticket/cloakroom/pardon/very much；新建 L1—L3 听写明细 + 4 张记忆卡片（照中文默写3遍）；待巩固 4 词不熟悉 0/2 |
 | 2026-11-23 | 多单元听写 Unit 3+4 **14/20**（2026-11-23 固定表）；错 6 词；启用 U3+U4 固定表；unhappy 已掌握；letter/biscuit/similar 巩固中 1/2；openly 退回；U3 musical/difference 卡片刷新 + openly 新卡；U4 exercise/complete/record 首录 + 记忆卡片 |
 | 2026-10-29 | Unit 3 单单元抽 10 词听写 **7/10**；错 musical/similar/difference；unhappy 升巩固中 1/2；similar/difference 记忆卡片 + 抄写 3 遍；musical 卡片刷新 |
