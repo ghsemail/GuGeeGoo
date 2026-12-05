@@ -8,10 +8,11 @@
 
 ## 当前课程进度
 
-**新概念英语第一册 · Lesson 1—6（听写进行中）**
+**新概念英语第一册 · Lesson 1—8（听写进行中）**
 
 | 批改 | 成绩 | 备注 |
 |------|------|------|
+| 第7—8课全量听写（20 词） | **15/20** | 12-05；错 nationality/taxi driver/air hostess/mechanic/hairdresser；L7 9/10、L8 6/10；错>4 须重听 5 错词（待执行）；意思未写；police man 等两词写法家长红勾按终审算对；未听原 6 待巩固词；air hostess 红笔订正尚未练 |
 | 第4—6课多单元听写（20 词，含 L1/L3 待巩固词） | **17/20** | 11-29；错 Swedish/ticket/American；L4 5/5、L5 本次 7/7、L6 本次 2/4；pardon/very much/cloakroom 升巩固中 1/2；错≤4不重听；意思未写；ticket 红勾仍计错 |
 | 第1—3课合听（31 词，不含 L3 方位词补充） | **27/31** | 11-28；错 ticket/cloakroom/pardon/very much；L1 9/11、L2 10/10、L3 8/10；错≤4不重听；意思未写；ticket 红勾仍计错 |
 
@@ -51,7 +52,8 @@
 | 项目 | 内容 |
 |------|------|
 | 待巩固（五年级） | letter、biscuit、similar 巩固中 1/2；musical、difference、openly、exercise、complete、record 不熟悉 0/2（共 9 词） |
-| 待巩固（新概念） | ticket、Swedish、American 不熟悉 0/2；cloakroom、pardon、very much 巩固中 1/2（共 6 词）；ticket 红笔订正待练；Swedish/American 红笔三遍已练 |
+| 待巩固（新概念） | nationality、taxi driver、air hostess、mechanic、hairdresser、ticket、Swedish、American 不熟悉 0/2；cloakroom、pardon、very much 巩固中 1/2（共 11 词）；air hostess/ticket 红笔订正待练；其余新错词多数红笔三遍已练 |
+| 待重听（新概念） | 12-05 卷 5 错词须打乱重听：nationality、taxi driver、air hostess、mechanic、hairdresser（尚未执行） |
 | 固定表 | **2026-11-23** Unit 3+4 多单元表已听写 **14/20**；错 ≥6 宜整组重听（打乱、不换表）；10-13 一二单元复习表保留存档；10-02 中文提示 2 次待家长确认 |
 | 详情（五年级） | `学科学习/英语/五年级/词汇/听写单词本.md` |
 | 详情（新概念） | `学科学习/英语/新概念/词汇/听写单词本.md` |
@@ -102,6 +104,7 @@
 | 短语完整性 | 动词短语必须写完整（只写 Take 不写 Take off 算错，2026-09-26 确定） |
 | 判分严格度 | 偏严格，培养写完整短语的习惯 |
 | 成绩与自改 | **成绩以家长最终判定为准**；练习题先写错后自己改对的，**按家长判定计错**（2026-10-06 第1单元巩固 Q26、Q24 确定） |
+| 新概念连写职业词 | 官方词表为连写（如 policeman、housewife）；若写成两词且家长打红勾，**按家长终审算对**，老师向家长说明官方连写形式（2026-12-05 L8 确定） |
 | 祈使句句首大写 | 句首大写的祈使句动词算对（如 Try 而非 try），2026-09-26 家长确认 |
 | 编码/标签 | 学生可见内容不出现 WP/MP 编码和知识点标签 |
 | Git | 直接提交 main，不开分支不开 PR |
@@ -165,6 +168,7 @@
 
 | 日期 | 内容 |
 |------|------|
+| 2026-12-05 | 新概念第一册第7—8课全量听写 **15/20**；新建 L7/L8 听写明细 + 5 张记忆卡片（照中文默写 3 遍）；待巩固 6→11 词；5 错词待重听；记录连写职业词两词写法家长红勾算对；air hostess 红笔订正尚未练 |
 | 2026-11-29 | 新概念第一册第4—6课多单元听写 **17/20**；错 Swedish/ticket/American；新建 L4—L6 听写明细；L1/L3 待巩固词 pardon/very much/cloakroom 升巩固中 1/2；Swedish/American 记忆卡片；待巩固 6 词 |
 | 2026-11-28 | 新概念第一册第1—3课合听 **27/31**；错 ticket/cloakroom/pardon/very much；新建 L1—L3 听写明细 + 4 张记忆卡片（照中文默写3遍）；待巩固 4 词不熟悉 0/2 |
 | 2026-11-23 | 多单元听写 Unit 3+4 **14/20**（2026-11-23 固定表）；错 6 词；启用 U3+U4 固定表；unhappy 已掌握；letter/biscuit/similar 巩固中 1/2；openly 退回；U3 musical/difference 卡片刷新 + openly 新卡；U4 exercise/complete/record 首录 + 记忆卡片 |
